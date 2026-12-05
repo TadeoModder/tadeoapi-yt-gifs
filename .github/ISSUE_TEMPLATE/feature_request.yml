@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest something Desktop GIFs could do.
+description: Suggest something GIFs could do.
 labels: ["enhancement"]
 body:
   - type: markdown
