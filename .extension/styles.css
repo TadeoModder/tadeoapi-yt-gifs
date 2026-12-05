@@ -1,0 +1,118 @@
+
+/* ===== Botón GIF (debajo del input) ===== */
+.tao-gif-btn-row { display: flex; padding: 4px 8px 8px 56px; }
+.tao-gif-btn {
+  background: transparent; border: 2px solid #fff; color: #fff;
+  border-radius: 18px; padding: 6px 16px; cursor: pointer;
+  font-weight: 600; font-size: 13px; transition: background .2s;
+}
+.tao-gif-btn:hover { background: rgba(255,255,255,.15); }
+
+/* ===== Popup ===== */
+.tao-gif-popup {
+  position: absolute; z-index: 99999;
+  width: 430px; max-height: 480px;
+  background: #212121; border: 1px solid #444; border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(0,0,0,.65);
+  display: flex; flex-direction: column; overflow: hidden;
+}
+.tao-gif-header {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 12px; border-bottom: 1px solid #333;
+}
+.tao-gif-title { color: #fff; font-weight: 600; font-size: 14px; flex: 1; }
+
+/* Toggle Online/Offline (switch) */
+.tao-gif-offline-toggle {
+  display: flex; align-items: center; gap: 6px;
+  color: #aaa; font-size: 12px; cursor: pointer; user-select: none;
+}
+.tao-gif-switch {
+  width: 34px; height: 18px; border-radius: 9px;
+  background: #444; position: relative; transition: background .2s;
+}
+.tao-gif-knob {
+  position: absolute; top: 2px; left: 2px;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: #fff; transition: left .2s;
+}
+.tao-gif-offline-toggle.on .tao-gif-switch { background: #f03; }
+.tao-gif-offline-toggle.on .tao-gif-knob { left: 18px; }
+.tao-gif-offline-toggle.on { color: #fff; }
+
+.tao-gif-close {
+  background: none; border: none; color: #aaa; font-size: 15px;
+  cursor: pointer; padding: 2px 6px; border-radius: 50%;
+}
+.tao-gif-close:hover { background: #333; color: #fff; }
+
+.tao-gif-body { display: flex; flex: 1; min-height: 0; }
+
+/* Sidebar */
+.tao-gif-sidebar {
+  width: 96px; border-right: 1px solid #333;
+  display: flex; flex-direction: column; padding: 8px 6px; gap: 4px;
+  background: #1a1a1a;
+}
+.tao-gif-tab {
+  background: transparent; border: none; color: #aaa;
+  text-align: left; padding: 8px 10px; border-radius: 8px;
+  cursor: pointer; font-size: 12px; font-weight: 600; white-space: nowrap;
+}
+.tao-gif-tab:hover { background: #2a2a2a; color: #fff; }
+.tao-gif-tab.activo { background: #f03; color: #fff; }
+
+/* Grid */
+.tao-gif-main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.tao-gif-search input {
+  width: 100%; padding: 10px 12px; box-sizing: border-box;
+  background: #181818; border: none; border-bottom: 1px solid #333;
+  color: #fff; outline: none; font-size: 13px;
+}
+.tao-gif-grid {
+  overflow-y: auto; display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px; padding: 10px; flex: 1;
+}
+.tao-gif-cell { position: relative; }
+.tao-gif-item {
+  width: 100%; border-radius: 8px; cursor: pointer; display: block;
+  border: 2px solid transparent; transition: border .15s, opacity .15s;
+}
+.tao-gif-item:hover { border-color: #f03; opacity: .9; }
+
+/* Corazón */
+.tao-gif-heart {
+  position: absolute; top: 6px; right: 6px;
+  width: 26px; height: 26px; border-radius: 50%; border: none;
+  background: transparent; color: #fff; font-size: 15px; line-height: 26px;
+  text-align: center; cursor: pointer;
+  text-shadow: 0 1px 3px rgba(0,0,0,.8);
+  opacity: 0; transition: opacity .15s, transform .15s;
+}
+.tao-gif-cell:hover .tao-gif-heart { opacity: 1; }
+.tao-gif-heart:hover { transform: scale(1.2); }
+.tao-gif-heart.activo { color: #f03; opacity: 1; }
+
+.tao-gif-status { color: #aaa; grid-column: 1 / -1; text-align: center; padding: 14px; }
+
+/* Confirmación */
+.tao-gif-confirm { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.tao-gif-confirm-img {
+  max-width: 100%; max-height: 200px; border-radius: 10px;
+  align-self: center; background: #000;
+}
+.tao-gif-confirm-txt { color: #ddd; font-size: 13px; display: flex; flex-direction: column; }
+.tao-gif-confirm-txt strong { color: #fff; }
+.tao-gif-confirm button {
+  border-radius: 18px; padding: 8px 16px; cursor: pointer;
+  font-weight: 600; font-size: 13px; border: none;
+}
+.tao-gif-use { background: #f03; color: #fff; }
+.tao-gif-use:hover { background: #d4022b; }
+.tao-gif-back { background: transparent; color: #aaa; border: 1px solid #444 !important; }
+.tao-gif-back:hover { color: #fff; border-color: #888 !important; }
+
+/* GIF publicado */
+.tao-gif-preview { margin-top: 8px; }
+.tao-gif-preview img { max-width: 260px; border-radius: 8px; display: block; }
