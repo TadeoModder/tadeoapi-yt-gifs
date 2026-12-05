@@ -1,0 +1,22 @@
+
+{
+  "manifest_version": 3,
+  "name": "TadeoAPI's YouTube GIFS",
+  "version": "1.0.9",
+  "description": "Publica GIFs de Giphy en los comentarios de YouTube, con favoritos y modo offline",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://api.giphy.com/*",
+    "https://media.giphy.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": { "128": "icons/icon.png" }
+}
