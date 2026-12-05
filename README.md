@@ -1,5 +1,6 @@
-
-
+<p align="center">
+<img src="https://raw.githubusercontent.com/TadeoModder/tadeoapi-yt-gifs/main/icons/icon.png" style="width: 150px;">
+</p>
 <h1 align="center">TadeoAPI's YouTube Gifs</h1>
 <p align="center">
   <strong>Post GIFs in YouTube comments and replies from a Desktop or PC browser.</strong>
@@ -10,10 +11,10 @@
 > The v1.0.8 is old! Download the v1.0.9 & v1.1.0 (android) in the releases state. 
 
 > [!WARNING]
-> Android Yandex Browser its officialy broken. The team has heen and be see the GIF button still with refresh doesnt appear. Since 21 Octobers report. Yandex Browser or other extension browser cant solution this. Isnt us or youtube problems. Its the future of yandex browser. Android isnt available right now.a
+> Other users cant see the gif but can visualize it in a comment button that will appear to redirect to the giphy gif link. Other users may see my custom error 403 message. But you or people with the extension can see it.
 
-> [!Warning] 
-> GitHub Releases is having problems. The account isues everything is currently broken. I am trying to fix these problems.
+> [!WARNING]
+> Android Yandex Browser its officialy broken. The team has heen and be see the GIF button still with refresh doesnt appear. Since 21 Octobers report. Yandex Browser or other extension browser cant solution this. Isnt us or youtube problems. Its the future of yandex browser. Android isnt available right now.a
 
 <p align="center">
 <img src="https://img.shields.io/badge/version-1.0.9-blue">
