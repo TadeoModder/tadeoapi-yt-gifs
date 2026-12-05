@@ -7,7 +7,7 @@
 
 
 > [!IMPORTANT]
-> The v1.0.8 is old! Download the v1.0.9 & v1.1.0 (android) in the releases state. And this Project is no longer Developed here
+> The v1.0.8 is old! Download the v1.0.9 & v1.1.0 (android) in the releases state. 
 
 > [!WARNING]
 > Android Yandex Browser its officialy broken. The team has heen and be see the GIF button still with refresh doesnt appear. Since 21 Octobers report. Yandex Browser or other extension browser cant solution this. Isnt us or youtube problems. Its the future of yandex browser. Android isnt available right now.a
